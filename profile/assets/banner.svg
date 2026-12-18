@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Offclock Labs — Built after hours. Useful around the clock.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101113"/>
+      <stop offset="1" stop-color="#15171A"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#24272E"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect x="680" y="0" width="520" height="300" fill="url(#dots)" opacity="0.55"/>
+
+    <!-- Moon mark -->
+    <rect x="76" y="78" width="144" height="144" rx="32" fill="#15171A" stroke="#2A2D35" stroke-width="2"/>
+    <circle cx="148" cy="150" r="39" fill="#F4C36B"/>
+    <circle cx="162" cy="140" r="34" fill="#15171A"/>
+    <circle cx="117" cy="120" r="3.5" fill="#A99AFB"/>
+    <circle cx="131" cy="108" r="2" fill="#A99AFB"/>
+
+    <!-- 2 AM clock -->
+    <circle cx="1030" cy="150" r="112" fill="#101113" fill-opacity="0.55" stroke="#24272E" stroke-width="2"/>
+    <circle cx="1030" cy="150" r="78" fill="none" stroke="#1B1D22" stroke-width="2"/>
+    <line x1="1030.0" y1="66.0" x2="1030.0" y2="48.0" stroke="#343842" stroke-width="3" stroke-linecap="round"/>
+    <line x1="1074.0" y1="73.8" x2="1081.0" y2="61.7" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1106.2" y1="106.0" x2="1118.3" y2="99.0" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1114.0" y1="150.0" x2="1132.0" y2="150.0" stroke="#343842" stroke-width="3" stroke-linecap="round"/>
+    <line x1="1106.2" y1="194.0" x2="1118.3" y2="201.0" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1074.0" y1="226.2" x2="1081.0" y2="238.3" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1030.0" y1="234.0" x2="1030.0" y2="252.0" stroke="#343842" stroke-width="3" stroke-linecap="round"/>
+    <line x1="986.0" y1="226.2" x2="979.0" y2="238.3" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="953.8" y1="194.0" x2="941.7" y2="201.0" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="946.0" y1="150.0" x2="928.0" y2="150.0" stroke="#343842" stroke-width="3" stroke-linecap="round"/>
+    <line x1="953.8" y1="106.0" x2="941.7" y2="99.0" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="986.0" y1="73.8" x2="979.0" y2="61.7" stroke="#343842" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1030" y1="150" x2="1030" y2="94" stroke="#A99AFB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1030" y1="150" x2="1061" y2="132" stroke="#A99AFB" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1030" cy="150" r="6" fill="#F4C36B"/>
+  </g>
+
+  <text x="260" y="131" fill="#F5F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Offclock Labs</text>
+  <text x="262" y="177" fill="#A99AFB" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="500">Built after hours. Useful around the clock.</text>
+  <text x="262" y="222" fill="#8B8F98" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">INDEPENDENT SOFTWARE LAB</text>
+</svg>
